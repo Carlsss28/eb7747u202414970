@@ -10,7 +10,7 @@ public interface ColdRoomRepository {
 
     List<ColdRoom> findAll();
 
-    ColdRoom save(ColdRoom profile);
+    ColdRoom save(ColdRoom coldRoom);
 
-    boolean existsByRoomCode(String roomCode);
+    long count();
 }
