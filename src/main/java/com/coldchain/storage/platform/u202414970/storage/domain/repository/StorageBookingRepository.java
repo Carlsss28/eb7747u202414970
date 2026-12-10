@@ -6,11 +6,5 @@ import java.util.List;
 import java.util.Optional;
 
 public interface StorageBookingRepository {
-    Optional<StorageBooking> findById(Long id);
-
-    List<StorageBooking> findAll();
-
-    StorageBooking save(StorageBooking booking);
-
-    boolean existsByCustomerId(String customerId);
+    StorageBooking save(StorageBooking storageBooking);
 }
